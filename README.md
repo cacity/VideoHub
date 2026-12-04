@@ -4,6 +4,12 @@
 
 简体中文  | [English](./README_en.md)
 
+## 推广信息
+
+**[【腾讯云国际站】热门产品特价售卖中](https://curl.qcloud.com/omyqRoyi)**
+
+[活动直达链接](https://www.tencentcloud.com/act/pro/cps?intl_cps_key=e1a0822cb5be9ecfbd85a08328435cb6)
+
 ## v0.8.1：整组图集下载与 PeanutDL 备用来源
 
 更新日期：2026-11-27。完整说明见 [v0.8.1 更新说明](./docs/release-v0.8.1.md)。
