@@ -6088,6 +6088,16 @@ def process_local_text(text_path, model=None, api_key=None, base_url=None, strea
     print(f"文本处理完成，文章已保存至: {summary_file}")
     return summary_file
 
+def create_example_batch_file(filename):
+    """创建 UTF-8 格式的批处理示例文件。"""
+    with open(filename, "x", encoding="utf-8") as batch_file:
+        batch_file.write(
+            "# 每行填写一个 YouTube 视频 URL，请在下方另起一行填写实际链接。\n"
+            "# https://www.youtube.com/watch?v=VIDEO_ID\n"
+        )
+    print(f"批处理示例文件已创建: {filename}")
+
+
 def create_template(template_name, content=None):
     """
     创建新的模板文件
@@ -6306,7 +6316,10 @@ if __name__ == "__main__":
     
     # 如果用户请求创建示例批处理文件
     if args.create_batch_file:
-        create_example_batch_file(args.batch_file_name)
+        try:
+            create_example_batch_file(args.batch_file_name)
+        except OSError as error:
+            parser.exit(1, f"无法创建批处理示例文件: {error}\n")
         exit(0)
     
     # 如果用户请求创建新模板
